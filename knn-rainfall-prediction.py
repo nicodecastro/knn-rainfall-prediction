@@ -191,7 +191,6 @@ def generate_output(metadata, features, test_set, test_set_classifications, accu
 
     # Add header text
     output_file.write('K-Nearest Neighbors for Weather Forecast Data\n')
-    output_file.write('JNTDeCastro, 2022-12523\n\n')
 
     # Add metadata
     output_file.write(f'Dataset size: {metadata[0]}\n')
